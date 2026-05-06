@@ -1,0 +1,12 @@
+Heuristic
+30 April 2026 Theory of computation
+
+fundamental theory of computer science, most abstruct course
+
+এখানে ৯০% জিনিস বোঝার বিষয়,
+basic theory 2 টা class e slide er theory পড়াবে,
+বাকি জিনিস board পড়াবে... ম্যাথের মতো 
+
+স্লাইডে বই এর নাম দেওয়া আছে।
+
+

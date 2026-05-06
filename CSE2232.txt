@@ -1,0 +1,11 @@
+Heuristic 
+27 april 2026 
+আজ CSE2232  Computer architecture and organizations  lab এ স্যার বলেছে
+
+synchronised data transmission system এর জন্য প্রয়োজনীয় ic 
+74161 (4 bit counter)
+74151(8bit mux),
+74164( serial in parallal out shift register (sipo)) 
+74373(D latch) 
+এগুলা চেক করে নিতে, 
+নেক্সট ল্যাবে এটা বানানো হবে।

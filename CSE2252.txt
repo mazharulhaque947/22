@@ -1,0 +1,35 @@
+1
+
+Heuristic 
+29/april/2026 CSE2252 Web application development lab
+ 
+স্যারের নির্দেশ, 
+on time ( সময় মতো ক্লাসে আসতে হবে)
+ক্লাসে কথা বলা যাবে না
+class এ ঢোকা বা বের হওয়ার জন্য জিজ্ঞেস করে বিরক্ত করা যাবে না।
+
+web site এর front end course এটা
+topic::
+html,css,javascript,UI/UX,react js,API 
+react js মেইন টপিক.
+
+lab final : API দিয়ে ওয়েব সাইট বানিয়ে দেখাতে হবে।
+
+lab1 HTML
+lab2 UI/UX
+lab3 CSS
+lab4 Bootstrap, tailwind css
+lab5 javascript 
+lab6 API call
+lab7 HTTP requet
+//এগুলা স্যারের course plan এ আছে দিবে।
+
+(1st lab task, HTML full, 
+tag html, head,body,ul,ol,table,div,nav,avl,img)
+source :: w3school
+important tool ::: Developer tool (browser এ থাকে)
+
+github এ পার্সোনাল একটা ওয়েব পেজ বানাতে হবে,,cv হিসেবে,।
+(github  এ নিজের একাউন্ট এর নামে repository বানালে ওটাই website হয়ে যায়)
+
++++++++++++++++++++++++++

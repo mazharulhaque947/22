@@ -1,0 +1,98 @@
+1
+Heuristic
+
+26 april 2026,  CSE2221 algorithm class
+
+ক্লাস কিভাবে নিবে এটা নিয়ে বলল স্যার
+(কিছু পড়ায় নাই)
+সবার codeforces id থাকা লাগবে
+
+একটা progress report  বানাইতে হবে,
+a4 সাইজ কাগজে লিখতে হবে,ও ক্লিপ বোর্ডে কাগজ গুলা যুক্ত করতে হবে,কয় তারিখে কি কি প্রবলেম সলভ করলাম,কি কি টপিকের,  
+এটা ল্যাব ফাইনালে জমা নিবে
+
+প্রথম ১ সপ্তাহের মধ্যে ১০০ টা কোডফোর্সের প্রবলেম এর রিপোর্ট জমা দিতে হবে,ল্যাব এ।
+
+ক্লাসে well Known algorithm  পড়ানো হবে
+
+যারা cp করো তারা এগুলার পাশাপাশি similar algorithm study করবা।
+
+stl (map,set,vector,pair)  C++ শিখে নিতে হবে।
+
+বই  Introduction to algorithms thomas cormen
+
++++++++++++++++++++++++++++++++++++++++
+2
+Heuristic 
+
+28 april 2026
+CSE2221 Algorithm 
+
+আজ ক্লাসে একটা প্রবলেম দিয়ে আলোচনা শুরু কললো,
+ (((চমৎকার একটা interactive ক্লাস ছিল।))) 
+
+একটা আন্ডিরেক্টেড গ্রাফ দিয়ে বলল
+a থেকে  e তে যাও যেন যাওয়ার পথে maximum  edge এর মান সব থেকে কম হয়,
+
+এটা সলভ এর উপায়, 
+ সব থেকে বড় আর সব থেকে ছোট এজ এর মানের মধ্য মান থেকে বড় সব গুলা এজ ডিলিট করে দাও , 
+যদি দেখা যায় এরপরেও a,e এ একটা পাথ আছে। 
+মানে উত্তর এই মধ্যমানের মধ্যেই আছে।
+না হলে  এই এজবগুলা ডিলিট করা যাবে না
+
+ শিক্ষা: আমরা গ্রাফ দেখেই ভাবি  গ্রাফের এলগরিদম গুলা ব্যাবহার করব (dfs,bsf,spaning tree)   তবে এটা অনেকটা binary search মতো algorithm  দিয়ে সলভ হয়ে গেলো।
+
+প্রোগ্রেস রিপোর্ট এর কিভাবে লিখব তা দেখায়ে দিছে।
+
+binary exponentiation শিখাইছে
+
+3^13  
+3^((1101)bin) binary set bit er position  অনুযায়ী power
+(3^8)* (3^4)*( 3^1) =3^(8+4+1)
+max =8;
+ans =1;
+base =3;
+
+for(i=1;i<=max;i=i*2)
+{
+if( i th position bit is high of the exponent) 
+{ ans=ans*base;}
+ans =ans*ans;   // base ^1,2,4,8,16...প্রতি ধাপে হচ্ছে
+}
+
+
+কোডফোর্সে binary search নিয়ে প্রবলেম সলভ করতে বলল,
+
+++ AI তো সব কোড করে আমরা তাহলে কেন এলগরিদম শিখব?? ++
+এটা নিয়ে আলাপ হইল
+
+ai ভুল করে + নতুন আইডিয়া তৈরি করতে পারে না
+
+++++++++++++++++++++++++++++++++++
+3
+Heuristic
+29 april 2026 CSE2221 Design and analysis of algorithms
+
+what is the best way to search list of people fast?
+
+ans :: Trie data structure 
+binary search tree  এর মতো, 
++ ডাটা ওভারল্যাপ করে রাখা যায়।
+টাইম, মেমোরি কমপ্লেসিটি কম।
+
+binary search O log n
+trie  O m  ( m= max word length) 
+
+problem 1
+1 M people (1-1000) range, show the index of 5,15,125
+1000 query
+
+solve== 2d vector to store location of each nubers
+
+if data range is -10k  to 50k   (large)
+use map.
+
+learn vector,map in c++
+
+
+++++++++++++++++++++++++++++++
