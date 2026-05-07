@@ -96,3 +96,69 @@ learn vector,map in c++
 
 
 ++++++++++++++++++++++++++++++
+4 
+Heuristic 
+3 may 2026
+CSE2221 Design and analysis of algorithms
+
+আজ ক্লাসে ২ টা প্রবলেম করাইছে...
+codeforces 2195B 
+ 2197B
+সবাই সাবমিট দিও।
+
+++++++++++++++++++++++++++++++++++++
+5
+Heuristic 
+5 may 2026
+CSE2221 Design and analysis of algorithms
+vjudge contest id 810557
+
+find best worst case. of a code
+problem
+a[ ] given, 500 query 
+ type 1  l<r sum of (index l to r)
+type 2 update a[i]=x.
+
+loop =TLE
+solve : 1segment tree (পরে শিখাবে)
+  2    square root decomposition O (root n)
+
++++++++++++++++++++++++++
+6
+Heuristic 
+6 may 2026
+CSE2221 Design and analysis of algorithms
+DSU (disjoint set union)
+repesents a graph using array
+step
+1) each node represents itself rep[a]=a
+2) rep[a]=b  // b is parent node
+
+find function 
+find(int x){
+  if(rep[x]==x) return x;
+  return find(rep[x]);
+
+}
+
+union   // to add 2 disjoint set
+union(int a,int b)
+{
+int c,d;
+c=find(a); // root of a
+d=find(b); // root of b
+rep[c]=d;
+}
+   
+//worst case long distance of  from root
+path compression 
+all node should directly point the root
+
+find(int x)
+{
+if(rep[x]==x){ return x; }
+return rep[x]=find(x);
+}
+
+sieve algorithm (prime number)
+bitwise sieve প্রতিটা বিট দিয়ে সিভের মতো true false সেভ রাখা, অনেক কম মেমোরি লাগবে

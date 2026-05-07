@@ -1,0 +1,128 @@
+1
+Heuristic 
+29 april 2026 MATH2231 Numarical methods
+
+book Introductory methods of numarical analysis S S Sastry
+
+numarical methode?  iterating way of problem solving 
+
+solve by same computation 
+
+float a,b,c
+a=1.5;
+b=1.5;
+c=3.0
+if(a+b==c) // true or false  
+ans true
+
+a=0.1; b=0.2; c=0.3
+ans false
+
+round of error, 
+.5 has exactly binary representation 
+
+but 0.1 hsa no exact binary representation
+why numerical analysis ::
+no arithmetic operation solution 
+
+task : approximation, iterative process,error management, convergence 
+
+application  f(x)=0
+      interpolation 
+
+
+error analysis
+1) significant digit 
+
+Error: 
+1) inherent error
+2)round off error
+3)truncation 
+
+error=actual - computed 
+total error = truncation error + round off error 
+
+absolute erroe Ea= | actual - computed  |
+
+related error Er=Ea/actual
+percent error Ep=Er*100%
+
+blander : logic, data,formula error
+propagation error. 
+
+round of error Ea<=0.5*10^-n
+
+question, does more terms in Taylor series makes it more correct? 
+
+no..  more term. = low truncation but higher round off error
+
+++++++++++++++++++++++++++++++++++++
+2
+Heuristic 
+4 may 2026
+round off even, banker's rounding
+
+round করে বিট কে even রাখার চেষ্টা।
+
+floating point in computer memory
+ieee 754 standard 
+32 bit
+1 bit (signe bit 0/1 = +/-) s
+8 bit exponent E
+23 bit mantissa M
+value = (-1)^s * (1.M)^(E-bias)
+bias for 32 bit 127 = (2^7 -1)
+ 
+1.bbbb= 1.M 
+power +bisa = E
+
+105.6 , 27.28
+given in significant formate
+এগুলোর accuracy  কত?
+0.5 ^ -n = 	accuracy 
+
+accuracy = number of significant bit
+precision = number of decimal point
+
+
+
+++++++++++++++++++++++++++++++++++++
+ 3
+Heuristic 
+6 may 2026
+MATH2231 Numarical methods
+root finding   f(x)=0;
+methodes 1) bracketing(bisection,false position)
+
+ 2)open meyhode
+
+intermediate value theorem
+bolzano thorem
+
+ bisection methode
+algorithm 
+1) find a,b   where f(a)*f(b)<0;
+2) c=(a+b)/2;
+3)if f(c)==0 stop
+4) if f(c)<0 replace a/b which gives (-) vleu 
+(if f(a)<0  replace a with c)  else f(c)>0 Replace  a/b which gives + vale (  f(b)>0 replace b with c)
+5) goto 2
+// sure but slow algorithm 
+N= log2(  (b-a)/e) // e=accepted  error range
+
+
+false position methode
+
+algorithm
+1) find a,b   where f(a)*f(b)<0;
+2)c= a- ( f(a)(b-a)/ (  f(b) -f(a) )) 
+  or c= ( af(b)-bf(a) ) /  ( f(b) - f(a)) 
+// (a,f(a))  (b,f(b)) রেখাএ এর মধ্যে এমন বিন্দু যেখানে y = 0)
+
+3) if f(c) == e // accepted error 
+4) if f(a)<0 and f(c)<0  a=c
+    if f(b)<0 and f(c) <0 b= c
+মানে যাদের চিহ্ন সেম তাদের মধ্যে বিনিময় হবে।
+5)  goto 2
+
+// fast but not sure

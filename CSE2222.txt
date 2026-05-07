@@ -27,3 +27,21 @@ x#y =453
 x*9999 / 3x  মানে ভিভাজ্য হবে
 
 লজিক ::::: y=2x;
+
+++++++++++++++++++++++++++++
+2
+Heuristic 
+5 may 2026
+CSE2221 Design and  analysis of algorithms
+vjudge contest id 810557
+
+find best worst case.of a code
+
+problem
+a[ ] given, 500 query 
+ type 1  l<r sum of (index l to r)
+type 2 update a[i]=x.
+
+loop =TLE
+solve : 1segment tree (পরে শিখাবে)
+  2    square root decomposition O (root n)

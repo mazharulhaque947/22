@@ -33,3 +33,14 @@ github এ পার্সোনাল একটা ওয়েব পেজ ব�
 (github  এ নিজের একাউন্ট এর নামে repository বানালে ওটাই website হয়ে যায়)
 
 +++++++++++++++++++++++++
+
+2 
+Heuristic 
+6 may 2026
+CSE2252 Web application development lab
+
+github এ নিজের একটা portfolio বানাতে হবে
+
+user name দিয়ে repository খুলে কোড লিখলেই ওয়েব সাইট তৈরি হয়ে যাবে
+
+usersname/github.io

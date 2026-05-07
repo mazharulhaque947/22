@@ -8,5 +8,84 @@ basic theory 2 টা class e slide er theory পড়াবে,
 বাকি জিনিস board পড়াবে... ম্যাথের মতো 
 
 স্লাইডে বই এর নাম দেওয়া আছে।
+introduction to theory of computation 
+anil maheshwari
+
+computation :::
+how efficient a problem can be solved on a model of computation (what) by algorithm (how)
+
+not only computer (digital,mechanical, quantum)
+including fundamental mathematical property of hardware and software. 
+
+what is computation?  calculation that follows an algorithm to find ans by mathematical logic
 
 
+evolution of theory of computation 
+
+1930 alan turing (turing machine),decidability,halting problem
+
+1940-1950 "finite automata",  noam chomsky "chomsky hierarchy" for language
+
+1969  intractable and tractable , NP hard problem
+
+1970-now  modern compiler,complexity theory,computational 
+
+problem ( classified by turing) 
+1)solvable 
+2) unsolvable 
+(if a problem solvable or not)
+solvable (classified by stephen kook)
+1) tractable 
+2)intractable 
+with more computation power intractable becomes tractable 
+theory of computation = (computation, complexity, automata)
+
+it is impossible to make a Debugger that can check if a programe will stop or not.
+
+moor's law::speed of computation in single processor will be double every 2 year.
+
+
++++++++++++++++++++++++++++
+2
+Heuristic 
+4 april 2026 
+CSE2211 Theory of computation
+ 
+আজ ক্লাসে আগের দিনের থিওরি রিপিট করছে।
+
+theory of computation 
+what is mathematical property of hardware and software 
+define computation, algorithm, mathemaical logic
+limitations of computer 
+
+application 
+compiler designs 
+AI
+Natural language precessing 
+Natural language understanding 
+text processing searching algorithm 
+cryptography 
+circuit design
+
+3 major part of theory of computation 
+1) complex : what makes comoutation hard 
+2) computable : can or can not be computed
+   ex 
+every even is sum of 2 factor, to proof that computer must check all numbers, so it is impossible. 
+
+3)automata : abstract machineane, taht can solve computational problem. 
+(automatic machine)
+
+formal language
+Gramer             language                          machine
+type 0           recursively enumerable      turing
+
+type 1          context sensitive               linerbound                                                                              non   deterministic machine
+type 2    context free       non deterministic push machine
+type 3   regular            finite state automata
+
+
+language example 
+a^2  finite automata
+{a^n b^m |n,m>=0}  PDA push down automata
+{a^p | p is prime }/ {a^n b^n c^n |n>=0} CSL context specific language LBA liner bound automata
