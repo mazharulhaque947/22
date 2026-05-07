@@ -89,3 +89,49 @@ language example
 a^2  finite automata
 {a^n b^m |n,m>=0}  PDA push down automata
 {a^p | p is prime }/ {a^n b^n c^n |n>=0} CSL context specific language LBA liner bound automata
+
+++++++++++++++++++++++++++++
+
+3 
+Heuristic 
+7 may 2026
+CSE2211 Theory of Computation 
+(2 hour class)
+ symbol :a,...z,A...Z,1....9.... 
+Alphabet : finite set of symbol  (summation চিহ্ন দিয়ে প্রকাশ)
+string : sequence of finite Alphabet 
+power Alphabet : if Alphabet =0,1 power 2 = 00,01,10,11
+closure  0,1,00,01,10,11........
+
+language :collection of strings over certain conditions 
+ex :L1= set of binary string length 2 
+= {  00,01,10,11} finite 
+L2 =starting with 0 ={ 0,00,01,000,.....   } Infinite 
+
+c programming language 
+Lc ={ P1,P2.......}
+check if language valid or not.
+
+we can check if string is represented as finite set
+
+finite representation : if finite then validity check is possible 
+
+finite automata:
+(pictorial or transition diagram)
+check if  string valid or not.
+
+can be represented by 5 tupple 
+F ={Q,sigma,fi,S,F   }
+Q =set of finite states ex A,B,C
+sigma = finite Alphabet 
+S=start
+F =set of final state
+fi = set of transition function
+
+FA (finite automata)  representation 1)mathematical notation 2)pictorial / transition diagram 3)Tabular methode
+
+fig: tabular representation 
+classification 
+FA 
+1) without output (yes no)[DFA,NFA, epsilonNFA ]
+2)with output [ moor Machine,mily machine) ]

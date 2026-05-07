@@ -1,0 +1,169 @@
+1
+Heuristic 
+
+28 /april /2026 CSE2231 Computer architecture and organization
+
+বই
+Computer Architecture and Organization
+by John P. Hayes
+Computer Organization and Architecture: Designing for Performance by William Stallings
+
+স্যারের স্লাইড নাই,স্লাইড দিবে না,বই দেখে পড়ে নিতে হবে
+মাঝে মাঝে কিছু অনলাইন রিসোর্স দিবে
+
+stallings
+
+1.1 
+what is computer architecture? thoes attributes of system known  to programmers 
+
+organizations?  operation unit interconnection 
+
+computer main unit, 5 টা
+i/o,process,memory,conteoll, (বলে নাই)
+এমন ৫ টা টপিক নিয়ে ৫ টা চ্যাপ্টার। 
+5*3 = 15
+computer  এ গুন এর কাজ যোগ দিয়ে করে
+5+5+5=15
+
+1.2 
+structure? which components are interconnected 
+
+function?  operations of each unit.
+
+computer block diagram,
+main parts process,data movement, memory,control 
+
+
+parts of computer 
+peripheral (computer) communication 
+
+
+cpu= Dpu( data processing unit) + pcu(process control unit)
+
+এমন চিত্র দেখাইছে বই এ এই অধ্যায় টা দেখলেই হবে
+
+
+programs?  sequence of instructions. 
+
+system bus = data bus,address bus,contro bus
+
+sir এর পরামর্শ, প্রতিদিন বই পড়বা... Diagram  গুলা ভালোভাবে দেখবা....,পুরান ৩-৪ বছরের প্রশ্ন দেখবা।
+
++++++++++++++++++++++++++++++++++++++
+2
+Heuristic 
+30 april 2026
+CSE2231 Computer architecture and organization
+stallings 10 edition
+chapter 1.2 থেকে multicore Processor 
+
+a chip with multiple procession unit
+
+stallings 8 edition
+chapter 2 
+1st gen computer:::
+IAS computer 1952 (by von neumann)
+
+ias computer diagram
+
+when generation changes only organizations changes, architecture remain same.
+
+ias computer memory 40 bit
+data last bit sign bit (0 sign bit, 1-39 number)
+address 20 bit 
+0-7 operation code (8 bit so 2^8 =256 max instruction)
+ 8-19 address
+
+ias cpu diagram (most important) 
+parts 1) data processing unit
+        2) control unit
+data processing unit =(alu,mbr,ac,mq)
+control unit = irr,pc,ir,mar,decoder
+
+how Processing cycle works
+
+মেমরি থেকে ডাটা নেয়, প্রোগ্রাম কাউন্টার বাড়তে,alu ডাটা প্রোসেস করে,কন্ট্রোল ইউনিট কন্ট্রোল করে থাকে,এই স্টেপ গুলা দেখাইছে। 
+
+
+ias computer instruction set
+
++++++++++++++++++++++++++++++++++++
+3 
+Heuristic
+3 may 2026
+CSE2231 Computer architecture and organization
+
+(ক্লাসের শুরুতে stallings বই এর ২য় অধ্যায় এর ২য়,৩য় জেনারেশন এর কম্পিউটার এর তথ্য গুলা দেখাইলো।কার স্পীড কতো কত সাল,এগুলা না পড়লেও চলবে)
+stallings 
+2.5 
+computer performance 
+1) clock speed
+2)instructions per second
+
+পরে এই বই পড়াইলো।
+বই Hayes ::::( পরের সব টপিক এই বই থেকেই পড়াবে।)
+3rd gen computer 
+IBM360  block diagram. গুরুত্বপূর্ণ.... 
+same as IAS. কিছু পার্থক্য আছে,16 টা  register 32 bit,floating alu,decimal alu.
+status register 4 bit এর.
+c= carry 8 th bit(9 তম)
+s= signe (+/-) msb
+z = if all bit is 0.
+v = overflow শেষ দুইটা ক্যারি বিটের xor....
+
+
+diagram of a personal computer processor
+
+ computer performance 
+ips (instructions per second)  = N/T
+N= number of instructions 
+T running time in second 
+
+cpi (cycle per instructions) = (f *10^6)/ips
+f= clock speed in MHz
+
+T=(N*cpi)/(f*10^6)    
+performance depends on
+cpi( architecture), software (instructions), f(hardware)
+
+1 Instruction uses 5 clock cycle
+fetch,decode,load,execute,store
+
+
+
+
++++++++++++++++++++++++++++++++++
+4
+Heuristic 
+5 may 2026
+CSE2231 Computer architecture and organization
+
+T= (N*cpi)/(f*10^6)
+T=N/ips 
+cpi=f*10^6 /ips
+MIPS (max instructions per second
+
+বই ar chatgpt থেকে এই বিষয়ে ম্যাথ করতে হবে।
+
+Hayes 45 page
+
+speed up  techniques 
+1) cache 
+2) pipeline (parallal processing) 
+3) large scale 
+
++++++++++++++++++++++++++++
+5
+Heuristic 
+7 may 2026
+CSE2231 Computer architecture and organization
+
+
+stallings 8 edition 
+(88   page)
+3.2  computer function
+
+fig 3.4 characteristics of a hypothetical machine.
+fig 3.5 example of execution cycle
+
+interrupt (   software, hardware,timer,i/o)
