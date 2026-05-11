@@ -126,3 +126,12 @@ algorithm
 5)  goto 2
 
 // fast but not sure
+
+++++++++++++++++++++++++++++
+
+4
+Heuristic 
+11 may 2026
+MATH2231 Numarical methods
+iteration method 
+Newton Rapson method

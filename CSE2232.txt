@@ -20,3 +20,13 @@ CSE2232 Computer architecture and organizations  lab
 sir আসে নাই, তবে অনেকে প্র‍্যাক্টিস করছে
 
 synchronous data transfer
+
+++++++++++++++++++++++++++++++++++++
+
+3
+Heuristic 
+11 may 2026
+CSE2232 Computer architecture and organizations  lab
+
+sir ক্লাসে বুঝায়ে দিছে,
+synchronous data transfer,আগামি ল্যাবে দেখবে..

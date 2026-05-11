@@ -167,3 +167,36 @@ fig 3.4 characteristics of a hypothetical machine.
 fig 3.5 example of execution cycle
 
 interrupt (   software, hardware,timer,i/o)
+
+
+++++++++++++++++++++++++++++++
+
+6
+Heuristic 
+10 may 2026
+CSE2231 Computer architecture and organization
+
+stallings 8 edition
+(pdf 97 page)
+
+how does interruption improves performance? 
+fig 3.7
+fig 3.9
+pdf page 101 
+multiple interrupt 
+1)disable ( sequential) 
+2) priority  (nested) 
+
+fig 3.14
+
+3.3 interaction structure 
+
+memory input (data, address, control)
+memory output (data)
+io input (data,address,control)
+io output (interrupt) 
+cpu input( data,address,interrupt)
+cpu output (data, address,control) 
+
+3.4 
+bus interconnection
