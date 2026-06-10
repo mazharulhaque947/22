@@ -180,3 +180,101 @@ b1,b2.....bv
 মানে bi টা চকলেট চুজ করে এর মধ্যে সব থেকে কম দামি টা ফ্রি পাবো.
 বাকি সব টাকা দিয়ে কিনতে হবে।
 কত কম খরচে সব চকলেট পাওয়া সম্ভব?
+
++++++++++++++++++++++++++++++
+
+8
+Heuristic 
+12 may 2026
+CSE2221 Design and analysis of algorithms
+
+গত ক্লাসে 2143B করাইছে ((1132B না))
+
+vjudge 815269 
+
+ক্লাসে টপোলজিক্যাল সর্ট পড়াইছে।  khan's algorithm 
+topological  সর্ট কি... একটা directed graph,যেখানে কোনো লুপ নাই।
+
+এখানে সর্ট হয় কাজের order অনুযায়ী...  কোন কাজের পর কোন কাজ করা যাবে। এখানে কাজের আগে dependency  আছে ওই কাজ গুলো আগে করতে হবে
+
+directed acyclic graph (DAG) এ কাজের dependency অনুযায়ী কোন কাজ আগে করতে হবে তা সাজানো।
+
+লজিক :: 
+যার কোনো dependency  নাই মানে indegree 0 তা আগে লিখো।এই নোড টি মুছে দাও।এর পর এই নোড থেকে বের হওয়া edge ( dependency)  গুলো মুছে দাও
+
+এভাবে চলতে থাকো।
+
++++++++++++++++++++++++++++
+
+9
+Heuristic 
+17 may 2026
+CSE2221 Design and analysis of algorithms
+
+###যেকোনো দিন topological sort এর উপর surprise test হতে পারে ###
+
+strongly connectd component (scc) ::
+একটা, directed গ্রাফে কোন পার্ট গুলো স্ট্রংলি কানেক্টেড, মানে ওই পার্টের যেকোনো নোড থেকে ওই পার্টের যেকোনো নোডে যাওয়া যাবে।
+
+খোজার উপায় 
+// kosaraju's algorithm 
+
+//১০০ টা কোডফোর্স প্রবলেম করা লাগবে....
+
++++++++++++++++++++++++++++++++
+10
+Heuristic 
+19 may 2026
+CSE2221 Design and analysis of algorithms
+
+ল্যাবের পরে ক্লাস ছিল..  শুধু ল্যাবের প্রবলেম নিয়ে আলা করছে।
+
++++++++++++++++++++++++++++++++
+
+11
+Heuristic 
+20 may 2026
+CSE2221 Design and analysis of algorithms
+
+Dijkstra
+(optimized  by priority queur O(V+E log(V))
+
+minimum spanning tree
+(optimized by DSU)
+
+++++++++++++++++++++++++++++++
+
+12
+Heuristic 
+9 june 2026
+CSE2221 Design and analysis of algorithms
+
+arr[ ] = -1 3 4 0 2 1
+find minimum value in range l,r  (q query) 
+O(q*n)
+
+method 1)  2d array (precompute)
+metehode 2) square root decomposition 
+methode 3 (main topic) : segmented tree
+সেগমেন্ট ট্রি আকো।
+next lab ২ টা square root decomposition 
+2 ta Dijkstra থেকে প্রবলেম সলভ করে আনতে হবে।
+
++++++++++++++++++++++++
+13
+Heuristic 
+10 june 2026
+CSE2221 Design and analysis of algorithms
+
+segment tree algorithm 
+segT(int tree[ ],int input[  ],int low,int high,int pos)
+{
+if(low==high){  tree[pos]=input[low]; return ;}
+int mid = (low+high)/2;
+segT( tree[ ], input[  ],low, mid,2*pos+1);
+segT( tree[ ], input[  ], mid+1,high,2*pos+2);
+tree[pos]=min(  tree[ 2*pos+1 ] , tree[ 2*pos+2  ] ) 
+}
+
+এই এলগরিদম এর টেবিল আকতে হবে 
+codeforced 2063B solve + এর best, worst case বের  করতে হবে।
