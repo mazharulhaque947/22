@@ -45,3 +45,29 @@ type 2 update a[i]=x.
 loop =TLE
 solve : 1segment tree (পরে শিখাবে)
   2    square root decomposition O (root n)
+
+
+++++++++++++++++++++++++++++
+3
+Heuristic 
+12 may 2026
+CSE2221 Design and  analysis of algorithms
+vjudge contest id 815269
+
+
++++++++++++++++++++++++++
+4
+Heuristic 
+19 may 2026
+CSE2221 Design and  analysis of algorithms
+vjudge contest id 817302 
+
++++++++++++++++++++++++++
+
+5
+Heuristic 
+9 june 2026
+CSE2221 Design and  analysis of algorithms
+vjudge contest id 822720
+
+vjudge এ গিয়ে CSERU ফলো দিয়ে রাখো... সব কনটেস্ট এখানেই হয়... পুরাতন প্রশ্ন গুলাও পাবা....
