@@ -71,3 +71,11 @@ CSE2221 Design and  analysis of algorithms
 vjudge contest id 822720
 
 vjudge এ গিয়ে CSERU ফলো দিয়ে রাখো... সব কনটেস্ট এখানেই হয়... পুরাতন প্রশ্ন গুলাও পাবা....
+
++++++++++++++++++++++++++
+
+6
+Heuristic 
+16 june 2026
+CSE2221 Design and  analysis of algorithms
+vjudge contest id 824162

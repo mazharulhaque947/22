@@ -278,3 +278,26 @@ tree[pos]=min(  tree[ 2*pos+1 ] , tree[ 2*pos+2  ] )
 
 এই এলগরিদম এর টেবিল আকতে হবে 
 codeforced 2063B solve + এর best, worst case বের  করতে হবে।
+
++++++++++++++++++++++++
+14
+Heuristic 
+10 june 2026
+CSE2221 Design and analysis of algorithms
+
+binary index tree 
+
++++++++++++++++++++++++
+15
+Heuristic 
+10 june 2026
+CSE2221 Design and analysis of algorithms
+
+subset sum
+{1,3,2} make subset sum =3
+brute force (make all combination ) bin 0-7 = 000,001,010,....111 দিয়ে সব সাবসেট সাম পাওয়া যায়।
+recursive (subset sum recursive algorithm)
+
+LCS (longest common subsequence) 
+
+
