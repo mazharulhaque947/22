@@ -79,3 +79,12 @@ Heuristic
 16 june 2026
 CSE2221 Design and  analysis of algorithms
 vjudge contest id 824162
+
++++++++++++++++++++++++++
+
+7
+Heuristic 
+23 june 2026
+CSE2221 Design and  analysis of algorithms
+vjudge contest id 825583
+
